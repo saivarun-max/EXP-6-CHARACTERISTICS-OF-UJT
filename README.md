@@ -15,7 +15,7 @@ Due to the existing PN junction, there will be a voltage drop. If voltage is app
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
 4. CIRCUIT DIAGRAM
 
- <img width="747" height="772" alt="image" src="https://github.com/user-attachments/assets/694df59c-eb8b-41e2-8acf-10f481dbeff3" />
+ <img width="761" height="708" alt="image" src="https://github.com/user-attachments/assets/fc478b63-cdb0-418c-ac36-caf94c5c9a3b" />
 
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
