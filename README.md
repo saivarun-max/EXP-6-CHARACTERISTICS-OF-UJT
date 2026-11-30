@@ -41,7 +41,7 @@ Simulation Results:
 
 <img width="762" height="680" alt="image" src="https://github.com/user-attachments/assets/526e3a8f-2b2e-4336-8f41-3310b62a4b1b" />
 
-<img width="762" height="682" alt="image" src="https://github.com/user-attachments/assets/adadfd2d-fb2e-41d1-b667-c144f9487e15" />
+<img width="762" height="682" alt="image" src="https://github.com/user-attachments/assets/75b3a61b-a9a2-4753-a556-005ace4e4423" />
 
 
 For VBB = 5 V and VBB = 8 V
